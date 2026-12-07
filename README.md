@@ -1,10 +1,10 @@
-# C
+# Data Structures
 
-Data structures and algorithms in C.
+Data structures and selected algorithms in C.
 
 ## Objective
 
-Study and practice essential concepts of data structures and algorithms, with this repository containing selected exercises from those studies.
+Study and practice essential data structures and algorithms, with this repository containing selected exercises from those studies.
 
 ## Structure
 
