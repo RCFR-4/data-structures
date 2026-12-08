@@ -67,7 +67,15 @@ int main()
     {
         printf("Value found: %d\n", aux->value);
 
-        previous->next = aux->next;
+        if (previous == NULL)
+        {
+            head = aux->next;
+        }
+        else
+        {
+            previous->next = aux->next;
+        }
+
         free(aux);
     }
     else
